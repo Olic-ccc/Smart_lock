@@ -1,0 +1,88 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.32.0.0
+Copyright (C) 2020 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: OLIC 2253280, HP Inc., LIC=MPPLD-8MCGH-HLPCL-0WXE4-67JGN-GDRAN
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.32.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.32.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.8.0
+Dialog DLL:      TCM.DLL V1.46.0.0
+ 
+<h2>Project:</h2>
+C:\Users\22532\Desktop\Smart_lock - ¸±±¾\MDK-ARM\Smart_lock.uvprojx
+Project File Date:  03/25/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Smart_lock'
+Note: source file '..\Drivers\KeyBoard_Driver\KeyBoard.c' - object file renamed from 'Smart_lock\KeyBoard.o' to 'Smart_lock\keyboard_1.o'.
+compiling freertos.c...
+../Core/Inc/circle_queue.h(54): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/AS608.h(16): warning:  #1295-D: Deprecated declaration PS_GetImage - give arg types
+  void PS_GetImage();
+../Core/Inc/AS608.h(28): warning:  #1295-D: Deprecated declaration PS_Match - give arg types
+  void PS_Match();
+../Core/Inc/AS608.h(29): warning:  #1295-D: Deprecated declaration WAK_Handler - give arg types
+  void WAK_Handler();
+../Core/Inc/AS608.h(30): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Drivers/OLED_Driver/oled.h(20): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Drivers/RC522_Driver/RC522_Driver.h(134): warning:  #1-D: last line of file ends without a newline
+  #endif 
+../Core/Inc/flash_user.h(15): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Drivers/KeyBoard_Driver/KeyBoard.h(13): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Src/freertos.c(80): warning:  #1295-D: Deprecated declaration FingerTask - give arg types
+  void FingerTask();
+../Core/Src/freertos.c(81): warning:  #1295-D: Deprecated declaration KeyTask - give arg types
+  void KeyTask();
+../Core/Src/freertos.c(82): warning:  #1295-D: Deprecated declaration RFIDTask - give arg types
+  void RFIDTask();
+../Core/Src/freertos.c(83): warning:  #1295-D: Deprecated declaration KeyBoardTask - give arg types
+  void KeyBoardTask();
+../Core/Src/freertos.c: 13 warnings, 0 errors
+linking...
+Program Size: Code=21572 RO-data=2584 RW-data=232 ZI-data=17784  
+FromELF: creating hex file...
+"Smart_lock\Smart_lock.axf" - 0 Error(s), 13 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.7.0.pack
+                ARM.CMSIS.5.7.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.4.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.0.0.pack
+                Keil.STM32F4xx_DFP.3.0.0
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Smart_lock
+  C:\Users\22532\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.4.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

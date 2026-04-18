@@ -1,0 +1,13 @@
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+smart_lock\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+smart_lock\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+smart_lock\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+smart_lock\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+smart_lock\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
