@@ -58,3 +58,10 @@ smart_lock\freertos.o: ../Drivers/RC522_Driver/RC522_Driver.h
 smart_lock\freertos.o: ../Drivers/KeyBoard_Driver/KeyBoard.h
 smart_lock\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.h
 smart_lock\freertos.o: ../Core/Inc/flash_user.h
+smart_lock\freertos.o: ..\Drivers\Servo_Driver\servo.h
+smart_lock\freertos.o: ../Core/Inc/app_global.h
+smart_lock\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.h
+smart_lock\freertos.o: ../Core/Inc/task_finger.h
+smart_lock\freertos.o: ../Core/Inc/task_rfid.h
+smart_lock\freertos.o: ../Core/Inc/task_keyboard.h
+smart_lock\freertos.o: ../Core/Inc/task_key.h

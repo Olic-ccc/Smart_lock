@@ -47,6 +47,7 @@ smart_lock\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
 smart_lock\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
 smart_lock\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
 smart_lock\main.o: ../Core/Inc/spi.h
+smart_lock\main.o: ../Core/Inc/tim.h
 smart_lock\main.o: ../Core/Inc/usart.h
 smart_lock\main.o: ../Core/Inc/gpio.h
 smart_lock\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

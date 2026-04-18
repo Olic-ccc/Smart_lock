@@ -1,6 +1,7 @@
 #include "KeyBoard.h"
 extern SemaphoreHandle_t OLED_Mutex;
 extern void OLED_Show_Message(char*msg,uint32_t duration_ms);
+extern SemaphoreHandle_t Sem_Servo_Open;
 char KeyMap[4][4]={
 {'1','2','3','A'},
 {'4','5','6','B'},
@@ -75,6 +76,7 @@ void Handle_Key_Action(char key){
 			if(SystemMode == LOCK_MODE_UNLOCK){
 				if(strcmp(InputBuffer,g_sys_config.password)==0){
 					OLED_Show_Message("Welcome!",1000);
+					xSemaphoreGive(Sem_Servo_Open);
 					memset(InputBuffer, 0, 7);
 					InputLen = 0;
 				}

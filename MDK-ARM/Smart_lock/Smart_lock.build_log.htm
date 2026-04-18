@@ -21,8 +21,8 @@ Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.8.0
 Dialog DLL:      TCM.DLL V1.46.0.0
  
 <h2>Project:</h2>
-C:\Users\22532\Desktop\Smart_lock - ¸±±¾\MDK-ARM\Smart_lock.uvprojx
-Project File Date:  03/25/2026
+C:\Users\22532\Desktop\Smart_lock\MDK-ARM\Smart_lock.uvprojx
+Project File Date:  04/18/2026
 
 <h2>Output:</h2>
 *** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
@@ -47,19 +47,25 @@ compiling freertos.c...
   #endif
 ../Drivers/KeyBoard_Driver/KeyBoard.h(13): warning:  #1-D: last line of file ends without a newline
   #endif
-../Core/Src/freertos.c(80): warning:  #1295-D: Deprecated declaration FingerTask - give arg types
-  void FingerTask();
-../Core/Src/freertos.c(81): warning:  #1295-D: Deprecated declaration KeyTask - give arg types
+..\Drivers\Servo_Driver\servo.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/app_global.h(35): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/task_finger.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/task_rfid.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/task_keyboard.h(12): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/task_key.h(5): warning:  #1295-D: Deprecated declaration KeyTask - give arg types
   void KeyTask();
-../Core/Src/freertos.c(82): warning:  #1295-D: Deprecated declaration RFIDTask - give arg types
-  void RFIDTask();
-../Core/Src/freertos.c(83): warning:  #1295-D: Deprecated declaration KeyBoardTask - give arg types
-  void KeyBoardTask();
-../Core/Src/freertos.c: 13 warnings, 0 errors
+../Core/Inc/task_key.h(7): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Src/freertos.c: 16 warnings, 0 errors
 linking...
-Program Size: Code=21572 RO-data=2584 RW-data=232 ZI-data=17784  
+Program Size: Code=23580 RO-data=2584 RW-data=244 ZI-data=17852  
 FromELF: creating hex file...
-"Smart_lock\Smart_lock.axf" - 0 Error(s), 13 Warning(s).
+"Smart_lock\Smart_lock.axf" - 0 Error(s), 16 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -82,7 +88,7 @@ Package Vendor: Keil
 
    * Component: ARM::CMSIS:CORE:5.4.0
       Include file:  CMSIS\Core\Include\tz_context.h
-Build Time Elapsed:  00:00:01
+Build Time Elapsed:  00:00:02
 </pre>
 </body>
 </html>
